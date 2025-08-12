@@ -10,9 +10,9 @@ Activity Log is a Codeigniter library used to record activity on a website and t
 
 ### Installation
 
-Logger requires [Codeigniter](https://codeigniter.com) version 3 to run.
+Logger requires [CodeIgniter](https://codeigniter.com) version 4 to run.
 
-- Copy library (Logger.php) into your `/application/library` folder.
+- Copy library (`Logger.php`) into your `app/Libraries` folder.
 - Import logger.sql into your database (or manually create the table).
 
 To manually create the table run the following command in your MySql command prompt:
